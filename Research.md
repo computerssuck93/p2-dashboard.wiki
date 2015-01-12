@@ -3,9 +3,6 @@
 1. too many logins
 2. no true portal
 3. poor visual design
-4. 
-
-
 
 ## Define hierarchy of needs/wants?
 
