@@ -17,4 +17,4 @@
 * Account - True SSO, Book orders
 
 * Colors Simple black and white
-*  Font Helvetica
+* Font Helvetica
