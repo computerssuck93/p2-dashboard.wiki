@@ -15,3 +15,7 @@
 * Registration - simplicity, no dropdowns or safe/better dropdowns (buffer zone)
 * canvas - mail is terrible
 * Account - True SSO, Book orders
+
+colors
+Simple black and white
+Font Helvetica
