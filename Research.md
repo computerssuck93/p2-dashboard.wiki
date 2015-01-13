@@ -16,6 +16,5 @@
 * canvas - mail is terrible
 * Account - True SSO, Book orders
 
-colors
-Simple black and white
-Font Helvetica
+* Colors Simple black and white
+*  Font Helvetica
